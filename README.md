@@ -1,28 +1,32 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00B4DB&height=200&section=header&text=GANESH%20D&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20ML%20Developer%20%7C%20Python%20Enthusiast&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00B4DB&height=200&section=header&text=GANESH%20D&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20ML%20Developer%20%7C%20Python%20Enthusiast&descAlignY=60&descSize=18" width="100%" alt="Ganesh D Portfolio Header"/>
 
 <a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00B4DB&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Artificial+Intelligence+%26+Machine+Learning;Python+Developer;Building+Smart+AI+Solutions;Always+Learning+%7C+Always+Building" />
-</a>
-
-<br/>
-
-<a href="https://github.com/Ganesh23013987">
-<img src="https://komarev.com/ghpvc/?username=Ganesh23013987&style=for-the-badge&color=00B4DB&label=PROFILE+VISITORS"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00B4DB&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Artificial+Intelligence+%26+Machine+Learning;Python+%7C+Java+%7C+SQL;Building+Smart+AI+Solutions;Always+Learning+%7C+Always+Building" alt="Animated introduction"/>
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/Ganesh23013987">
-<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github"/>
+<img src="https://komarev.com/ghpvc/?username=Ganesh23013987&style=for-the-badge&color=00B4DB&label=PROFILE+VISITORS" alt="Profile visitors"/>
+</a>
+
+<a href="https://github.com/Ganesh23013987?tab=followers">
+<img src="https://img.shields.io/github/followers/Ganesh23013987?style=for-the-badge&color=00B4DB&label=FOLLOWERS" alt="GitHub followers"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Ganesh23013987">
+<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/ganesh-d-aba60b317">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-<a href="mailto:ganeshdganesh020@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=ganeshdganesh020@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 </div>
@@ -38,7 +42,7 @@ I am passionate about developing intelligent applications and solving real-world
 - 🎓 B.Tech Artificial Intelligence & Machine Learning
 - 📅 Graduation: 2027
 - 📊 CGPA: 8.54 / 10
-- 💻 Interested in Python, AI, ML and Data Analytics
+- 💻 Interested in Python, Java, SQL, AI, ML and Data Analytics
 - 🧠 Exploring NLP, OCR and Generative AI
 - 🚀 Interested in building practical technology solutions
 
@@ -48,21 +52,32 @@ I am passionate about developing intelligent applications and solving real-world
 
 <div align="center">
 
-### Programming Languages
+### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,cpp,mysql" />
+<img src="https://skillicons.dev/icons?i=python,java,mysql" alt="Python Java and SQL"/>
 
-### AI, ML & Data Analytics
+<br/><br/>
 
+### 🤖 AI, ML & Data Analytics
+
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NLP-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OCR-008080?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn"/>
+<img src="https://img.shields.io/badge/Data%20Analytics-00897B?style=for-the-badge"/>
 
-### Web Development & Tools
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,flask,streamlit,git,github,vscode"/>
+<a href="https://colab.research.google.com/">
+<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" alt="Google Colab"/>
+</a>
+<a href="https://jupyter.org/">
+<img src="https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook"/>
+</a>
+
+<br/><br/>
+
+### 🌐 Web Development & Tools
+
+<img src="https://skillicons.dev/icons?i=html,css,js,streamlit,git,github,vscode" alt="Web development and developer tools"/>
 
 </div>
 
@@ -72,32 +87,36 @@ I am passionate about developing intelligent applications and solving real-world
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 📄 Intelligent Document Verification System
 
 An AI-based solution for extracting and validating information from semi-structured documents.
 
 **Technologies:**
+
 - Python
 - EasyOCR
 - OpenCV
 - NLP
-- Fuzzy Matching
+- RapidFuzz
 - Streamlit
 
+<br/>
+
 <a href="https://github.com/Ganesh23013987/extraction_and_verification_of_semi_categorized_data">
-<img src="https://img.shields.io/badge/Explore%20Project-00B4DB?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore%20Project-00B4DB?style=for-the-badge&logo=github&logoColor=white" alt="Explore project"/>
 </a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🌧️ Cloudburst Prediction System
 
 Machine learning application for predicting the possibility of heavy rainfall using meteorological data.
 
 **Technologies:**
+
 - Python
 - XGBoost
 - Machine Learning
@@ -109,6 +128,29 @@ Machine learning application for predicting the possibility of heavy rainfall us
 </td>
 </tr>
 </table>
+
+<details>
+<summary><b>View Intelligent Document Verification System workflow</b></summary>
+
+1. Upload a document.
+2. Extract text using OCR.
+3. Process information using NLP.
+4. Enter user details for verification.
+5. Match information using fuzzy matching.
+6. Display verification results.
+
+</details>
+
+<details>
+<summary><b>View Cloudburst Prediction workflow</b></summary>
+
+1. Collect meteorological data.
+2. Preprocess the dataset.
+3. Apply XGBoost machine learning.
+4. Predict the possibility of heavy rainfall.
+5. Display prediction results through Flask.
+
+</details>
 
 ---
 
@@ -148,13 +190,17 @@ Machine learning application for predicting the possibility of heavy rainfall us
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Ganesh23013987&show_icons=true&theme=tokyonight&hide_border=true"/>
+<a href="https://github.com/Ganesh23013987">
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Ganesh23013987&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+</a>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganesh23013987&layout=compact&theme=tokyonight&hide_border=true"/>
+<a href="https://github.com/Ganesh23013987">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganesh23013987&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+</a>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Ganesh23013987&theme=tokyonight&hide_border=true"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=Ganesh23013987&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
 
@@ -164,7 +210,7 @@ Machine learning application for predicting the possibility of heavy rainfall us
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Ganesh23013987&theme=tokyonight&no-frame=true&row=1&column=6" width="100%"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Ganesh23013987&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" alt="GitHub trophies"/>
 
 </div>
 
@@ -174,7 +220,7 @@ Machine learning application for predicting the possibility of heavy rainfall us
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ganesh23013987&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ganesh23013987&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity"/>
 
 </div>
 
@@ -187,20 +233,26 @@ Machine learning application for predicting the possibility of heavy rainfall us
 ### Have an opportunity or interesting project? Let's talk!
 
 <a href="https://github.com/Ganesh23013987">
-<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"/>
 </a>
 
 <a href="https://www.linkedin.com/in/ganesh-d-aba60b317">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:ganeshdganesh020@gmail.com?subject=Opportunity%20for%20Ganesh">
-<img src="https://img.shields.io/badge/Gmail-Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
 </a>
 
 <br/><br/>
 
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=ganeshdganesh020@gmail.com&su=Professional%20Enquiry">
+<img src="https://img.shields.io/badge/Gmail-Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email"/>
+</a>
+
+<br/><br/>
+
+📧 **Email:** [ganeshdganesh020@gmail.com](mailto:ganeshdganesh020@gmail.com)
+
 📍 Chennai, Tamil Nadu, India
+
+<br/>
 
 **💡 Learning | Building | Innovating**
 
@@ -208,4 +260,4 @@ Machine learning application for predicting the possibility of heavy rainfall us
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00B4DB&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00B4DB&height=120&section=footer" width="100%" alt="Footer decoration"/>
