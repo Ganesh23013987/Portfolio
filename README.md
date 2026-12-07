@@ -1,14 +1,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00B4DB&height=220&section=header&text=GANESH%20D&fontSize=55&fontColor=FFFFFF&fontAlignY=40&desc=AI%20%7C%20ML%20%7C%20DATA%20ANALYTICS&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Ganesh D GitHub Profile Header"/>
-
 <div align="center">
 
 <a href="https://readme-typing-svg.demolab.com">
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00B4DB&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Ganesh+D+%F0%9F%91%8B;AI+%26+ML+Enthusiast;Python+%7C+Java+%7C+SQL;Interested+in+Data+Analytics;Building+Smart+AI+Solutions;Always+Learning+%7C+Always+Building" alt="Animated introduction"/>
 </p></a>
-
-<br/>
 
 <a href="https://github.com/Ganesh23013987">
 <img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
