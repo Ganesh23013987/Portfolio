@@ -62,7 +62,7 @@ I am passionate about developing intelligent applications and solving real-world
   <img src="https://img.shields.io/badge/MS%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
   <img src="https://img.shields.io/badge/ML%20Fundamentals-FF8C00?style=for-the-badge" />
 </p>
-
+<br/>
 ### 🌐 Web Development & Tools
 
 <img src="https://skillicons.dev/icons?i=html,css,js,streamlit,git,github,vscode" alt="Web development and developer tools"/>
