@@ -15,7 +15,8 @@
 <img src="https://img.shields.io/github/followers/Ganesh23013987?style=for-the-badge&color=00B4DB&label=FOLLOWERS" alt="GitHub followers"/>
 </a>
 
-<br/><br/>
+<br/>
+
 <a href="https://github.com/Ganesh23013987">
 <img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
