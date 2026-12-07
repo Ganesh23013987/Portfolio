@@ -3,44 +3,43 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00B4DB&height=200&section=header&text=GANESH%20D&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20ML%20Developer%20%7C%20Python%20Enthusiast&descAlignY=60&descSize=18" width="100%"/>
 
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00B4DB&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Artificial+Intelligence+%26+Machine+Learning;Python+Developer;Building+Smart+AI+Solutions;Always+Learning+%7C+Always+Building" />
-</a>
+<img src="https://github.com/Ganesh23013987.png" width="155" height="155" style="border-radius:50%;" alt="Ganesh D GitHub Profile Photo"/>
 
-<br/>
+# Hi, I'm Ganesh D 👋
+
+### AI & ML Undergraduate | Python Developer
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00B4DB&center=true&vCenter=true&width=600&lines=Artificial+Intelligence+%26+Machine+Learning;Python+%7C+Java+%7C+SQL;Data+Analytics+Enthusiast;Building+Real-World+Projects" />
 
 <a href="https://github.com/Ganesh23013987">
 <img src="https://komarev.com/ghpvc/?username=Ganesh23013987&style=for-the-badge&color=00B4DB&label=PROFILE+VISITORS"/>
 </a>
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/Ganesh23013987">
-<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
 </a>
 <a href="https://www.linkedin.com/in/ganesh-d-aba60b317">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
-<a href="mailto:ganeshdganesh020@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=ganeshdganesh020@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-## 👋 About Me
+## 👨‍💻 About Me
 
-Hello! I'm **Ganesh D**, an Artificial Intelligence and Machine Learning undergraduate at Saveetha Engineering College, Chennai.
-
-I am passionate about developing intelligent applications and solving real-world problems through programming and machine learning.
-
-- 🎓 B.Tech Artificial Intelligence & Machine Learning
-- 📅 Graduation: 2027
-- 📊 CGPA: 8.54 / 10
-- 💻 Interested in Python, AI, ML and Data Analytics
-- 🧠 Exploring NLP, OCR and Generative AI
-- 🚀 Interested in building practical technology solutions
+- 🎓 B.Tech Artificial Intelligence and Machine Learning student.
+- 🏫 Saveetha Engineering College, Chennai.
+- 📅 Graduation Year: 2027.
+- 📊 CGPA: 8.54 / 10.
+- 💻 Interested in Python, Java, SQL, AI and Machine Learning.
+- 🧠 Exploring intelligent applications and data-driven solutions.
+- 🚀 Passionate about learning and building practical projects.
 
 ---
 
@@ -48,21 +47,35 @@ I am passionate about developing intelligent applications and solving real-world
 
 <div align="center">
 
-### Programming Languages
+### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,cpp,mysql" />
+<img src="https://skillicons.dev/icons?i=python,java,mysql" />
 
-### AI, ML & Data Analytics
+<br/>
 
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white"/>
+
+<br/><br/>
+
+### 🤖 AI, ML & Data Analytics
+
+<img src="https://skillicons.dev/icons?i=googlecolab,jupyter" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NLP-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OCR-008080?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn"/>
+<img src="https://img.shields.io/badge/Data%20Analytics-00897B?style=for-the-badge"/>
 
-### Web Development & Tools
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,flask,streamlit,git,github,vscode"/>
+### 🌐 Web Development & Tools
+
+<img src="https://skillicons.dev/icons?i=html,css,js,streamlit,git,github,vscode" />
+
+<br/><br/>
 
 </div>
 
@@ -76,18 +89,18 @@ I am passionate about developing intelligent applications and solving real-world
 
 ### 📄 Intelligent Document Verification System
 
-An AI-based solution for extracting and validating information from semi-structured documents.
+AI-powered document verification using OCR, NLP and fuzzy matching.
 
 **Technologies:**
 - Python
 - EasyOCR
 - OpenCV
 - NLP
-- Fuzzy Matching
+- RapidFuzz
 - Streamlit
 
 <a href="https://github.com/Ganesh23013987/extraction_and_verification_of_semi_categorized_data">
-<img src="https://img.shields.io/badge/Explore%20Project-00B4DB?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00B4DB?style=for-the-badge&logo=github"/>
 </a>
 
 </td>
@@ -95,7 +108,7 @@ An AI-based solution for extracting and validating information from semi-structu
 
 ### 🌧️ Cloudburst Prediction System
 
-Machine learning application for predicting the possibility of heavy rainfall using meteorological data.
+Machine learning application to predict heavy rainfall using meteorological data.
 
 **Technologies:**
 - Python
@@ -104,7 +117,7 @@ Machine learning application for predicting the possibility of heavy rainfall us
 - Flask
 - HTML & CSS
 
-**Achievement:** IBM Z Datathon 2025
+**IBM Z Datathon 2025**
 
 </td>
 </tr>
@@ -138,9 +151,9 @@ Machine learning application for predicting the possibility of heavy rainfall us
 
 ## 📜 Certifications
 
-- Fundamentals of AI
-- Introduction to Machine Learning
-- SQL Basics
+- 🏅 Fundamentals of AI
+- 🏅 Introduction to Machine Learning
+- 🏅 SQL Basics
 
 ---
 
@@ -160,7 +173,7 @@ Machine learning application for predicting the possibility of heavy rainfall us
 
 ---
 
-## 🏆 GitHub Achievements
+## 🏆 GitHub Trophies
 
 <div align="center">
 
@@ -180,31 +193,37 @@ Machine learning application for predicting the possibility of heavy rainfall us
 
 ---
 
-## 🤝 Let's Connect!
+## 📬 Contact & Connect
 
 <div align="center">
 
-### Have an opportunity or interesting project? Let's talk!
+### Let's connect and collaborate!
 
 <a href="https://github.com/Ganesh23013987">
-<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="https://www.linkedin.com/in/ganesh-d-aba60b317">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="mailto:ganeshdganesh020@gmail.com?subject=Opportunity%20for%20Ganesh">
-<img src="https://img.shields.io/badge/Gmail-Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=ganeshdganesh020@gmail.com&su=Professional%20Enquiry">
+<img src="https://img.shields.io/badge/Gmail-Send%20Me%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-📍 Chennai, Tamil Nadu, India
+📧 **Email:** [ganeshdganesh020@gmail.com](mailto:ganeshdganesh020@gmail.com)
 
-**💡 Learning | Building | Innovating**
+📍 **Location:** Chennai, Tamil Nadu, India
 
-⭐ Thanks for visiting my profile!
+💼 **LinkedIn:** [Ganesh D](https://www.linkedin.com/in/ganesh-d-aba60b317)
+
+<br/>
+
+### 💡 Learn • Build • Innovate
+
+⭐ Thanks for visiting my GitHub profile!
 
 </div>
 
