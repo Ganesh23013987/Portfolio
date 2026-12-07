@@ -121,6 +121,10 @@ Machine learning application for predicting the possibility of heavy rainfall us
 - Flask
 - HTML & CSS
 
+<a href="https://github.com/Ganesh23013987/CloudBurst-Prediction-System">
+<img src="https://img.shields.io/badge/Explore%20Project-00B4DB?style=for-the-badge&logo=github&logoColor=white" alt="Explore project"/>
+</a>
+
 **Achievement:** IBM Z Datathon 2025
 
 </td>
@@ -147,11 +151,6 @@ Machine learning application for predicting the possibility of heavy rainfall us
 3. Apply XGBoost machine learning.
 4. Predict the possibility of heavy rainfall.
 5. Display prediction results through Flask.
-
-<a href="https://github.com/Ganesh23013987/CloudBurst-Prediction-System">
-<img src="https://img.shields.io/badge/Explore%20Project-00B4DB?style=for-the-badge&logo=github&logoColor=white" alt="Explore project"/>
-</a>
-
 </details>
 
 ---
