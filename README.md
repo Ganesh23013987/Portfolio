@@ -48,20 +48,20 @@ I am passionate about developing intelligent applications and solving real-world
 
 ### 🤖 AI, ML & Data Analytics
 
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data%20Analytics-00897B?style=for-the-badge"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-512DA8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MACHINE%20LEARNING-142D3E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DATA%20ANALYTICS-009688?style=for-the-badge" />
+</p>
 
-<br/><br/>
-
-<a href="https://colab.research.google.com/">
-<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" alt="Google Colab"/>
-</a>
-<a href="https://jupyter.org/">
-<img src="https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook"/>
-</a>
-
-<br/><br/>
+<p align="center">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data%20Analysis-2E8B57?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MS%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/ML%20Fundamentals-FF8C00?style=for-the-badge" />
+</p>
 
 ### 🌐 Web Development & Tools
 
