@@ -1,6 +1,7 @@
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00B4DB&height=220&section=header&text=GANESH%20D&fontSize=55&fontColor=FFFFFF&fontAlignY=40&desc=AI%20%7C%20ML%20%7C%20DATA%20ANALYTICS&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Ganesh D GitHub Profile Header"/>
 
+<div align="center">
 
 <a href="https://readme-typing-svg.demolab.com">
 <p align="center">
