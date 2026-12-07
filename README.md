@@ -1,7 +1,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00B4DB&height=200&section=header&text=GANESH%20D&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20ML%20Developer%20%7C%20Python%20Enthusiast&descAlignY=60&descSize=18" width="100%" alt="Ganesh D Portfolio Header"/>
 
 <a href="https://readme-typing-svg.demolab.com">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00B4DB&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Artificial+Intelligence+%26+Machine+Learning;Python+%7C+Java+%7C+SQL;Building+Smart+AI+Solutions;Always+Learning+%7C+Always+Building" alt="Animated introduction"/>
@@ -41,7 +40,6 @@ I am passionate about developing intelligent applications and solving real-world
 
 - 🎓 B.Tech Artificial Intelligence & Machine Learning
 - 📅 Graduation: 2027
-- 📊 CGPA: 8.54 / 10
 - 💻 Interested in Python, Java, SQL, AI, ML and Data Analytics
 - 🧠 Exploring NLP, OCR and Generative AI
 - 🚀 Interested in building practical technology solutions
@@ -172,9 +170,7 @@ Machine learning application for predicting the possibility of heavy rainfall us
 | Qualification | Institution | Year |
 |---|---|---|
 | B.Tech – AIML | Saveetha Engineering College | 2023–2027 |
-| Higher Secondary | Nehru Govt Boys Hr Sec School | 2016–2023 |
 
-**CGPA: 8.54 / 10**
 
 ---
 
@@ -183,46 +179,6 @@ Machine learning application for predicting the possibility of heavy rainfall us
 - Fundamentals of AI
 - Introduction to Machine Learning
 - SQL Basics
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<a href="https://github.com/Ganesh23013987">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Ganesh23013987&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-</a>
-
-<a href="https://github.com/Ganesh23013987">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganesh23013987&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-</a>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Ganesh23013987&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Ganesh23013987&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" alt="GitHub trophies"/>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ganesh23013987&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity"/>
-
-</div>
 
 ---
 
