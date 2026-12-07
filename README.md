@@ -6,8 +6,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00B4DB&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Artificial+Intelligence+%26+Machine+Learning;Python+%7C+Java+%7C+SQL;Building+Smart+AI+Solutions;Always+Learning+%7C+Always+Building" alt="Animated introduction"/>
 </a>
 
-<br/><br/>
-
+<br/>
 <a href="https://github.com/Ganesh23013987">
 <img src="https://komarev.com/ghpvc/?username=Ganesh23013987&style=for-the-badge&color=00B4DB&label=PROFILE+VISITORS" alt="Profile visitors"/>
 </a>
