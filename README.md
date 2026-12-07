@@ -3,8 +3,9 @@
 
 
 <a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00B4DB&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Artificial+Intelligence+%26+Machine+Learning;Python+%7C+Java+%7C+SQL;Building+Smart+AI+Solutions;Always+Learning+%7C+Always+Building" alt="Animated introduction"/>
-</a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00B4DB&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Ganesh+D+%F0%9F%91%8B;AI+%26+ML+Enthusiast;Python+%7C+Java+%7C+SQL;Interested+in+Data+Analytics;Building+Smart+AI+Solutions;Always+Learning+%7C+Always+Building" alt="Animated introduction"/>
+</p></a>
 
 <br/>
 
