@@ -39,6 +39,7 @@ I am passionate about developing intelligent applications and solving real-world
 
 <div align="center">
 
+
 ### 💻 Programming Languages
 
 <img src="https://skillicons.dev/icons?i=python,java,mysql" alt="Python Java and SQL"/>
