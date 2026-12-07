@@ -54,8 +54,6 @@ I am passionate about developing intelligent applications and solving real-world
   <img src="https://img.shields.io/badge/DATA%20ANALYTICS-009688?style=for-the-badge" />
 </p>
 
-<br/>
-
 <p align="center">
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
