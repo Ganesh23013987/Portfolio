@@ -64,10 +64,11 @@ I am passionate about developing intelligent applications and solving real-world
 
 <br/>
 
-### 🌐 Web Development & Tools
+<h3 align="center">🌐 Web Development & Tools</h3>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,streamlit,git,github,vscode" alt="Web development and developer tools"/>
-
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,streamlit,git,github,vscode&theme=dark" alt="HTML CSS Streamlit Git GitHub VS Code"/>
+</p>
 </div>
 
 ---
