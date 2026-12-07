@@ -1,262 +1,125 @@
-
-<!-- ===================================================== -->
-<!--                 GANESH D - PORTFOLIO                  -->
-<!-- ===================================================== -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101C2C,100:163B59&height=8" width="100%"/>
+# Hi, I'm Ganesh D 👋
 
-<br/>
-
-# GANESH D.
-
-### AI & MACHINE LEARNING DEVELOPER
-
-**Python Developer | Machine Learning | Data Analytics**
-
-<br/>
-
-<a href="https://github.com/Ganesh23013987">
-<img src="https://img.shields.io/badge/GitHub-Portfolio-18202A?style=flat-square&logo=github"/>
-</a>
-<a href="https://www.linkedin.com/in/ganesh-d-aba60b317">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin"/>
-</a>
-<a href="mailto:ganeshdganesh020@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-DB4437?style=flat-square&logo=gmail"/>
-</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&pause=1800&color=36B9D8&center=true&vCenter=true&width=650&lines=Building+Intelligent+Applications;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Practical+Solutions;Learning+%7C+Developing+%7C+Innovating"/>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101C2C,100:163B59&height=2" width="75%"/>
-
-</div>
-
-<br/>
-
-## 01 / PROFESSIONAL PROFILE
-
-I am an Artificial Intelligence and Machine Learning undergraduate at **Saveetha Engineering College, Chennai**, with an interest in developing practical technology solutions.
-
-My interests include Python development, machine learning, data analytics and intelligent applications. I enjoy exploring technologies, solving programming problems and transforming ideas into working projects.
-
-- **Education:** B.Tech – Artificial Intelligence & Machine Learning
-- **Institution:** Saveetha Engineering College
-- **Graduation:** 2027
-- **CGPA:** 8.54 / 10
-- **Location:** Chennai, Tamil Nadu, India
-
----
-
-## 02 / TECHNICAL EXPERTISE
-
-<div align="center">
-
-### PROGRAMMING LANGUAGES
-
-<a href="https://www.python.org/">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-</a>
-<a href="https://www.java.com/">
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-</a>
-<a href="https://www.mysql.com/">
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-### AI, MACHINE LEARNING & DATA ANALYTICS
-
-<a href="https://colab.research.google.com/">
-<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
-</a>
-<a href="https://jupyter.org/">
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-</a>
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-5936A3?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-183A50?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data%20Analytics-087F8C?style=for-the-badge"/>
-
-<br/><br/>
-
-### WEB DEVELOPMENT & DEVELOPMENT TOOLS
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-</a>
-<a href="https://streamlit.io/">
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C4DFF&center=true&vCenter=true&width=600&lines=B.Tech+AI+%26+ML+Student;Python+%7C+SQL+%7C+Data+Analysis;Machine+Learning+Enthusiast;Turning+data+into+insights" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<a href="https://git-scm.com/">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-</a>
-<a href="https://github.com/">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://code.visualstudio.com/">
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-</a>
+![Location](https://img.shields.io/badge/Chennai,_India-7C4DFF?style=for-the-badge&logo=googlemaps&logoColor=white)
+![CGPA](https://img.shields.io/badge/CGPA-8.54%2F10-2ea44f?style=for-the-badge&logo=academia&logoColor=white)
+![Profile Views](https://komarev.com/ghpvc/?username=Ganesh23013987&style=for-the-badge&color=7C4DFF)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ganesh-d-aba60b317)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ganeshdganesh020@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ganesh23013987)
 
 </div>
 
 ---
 
-## 03 / FEATURED PROJECTS
+## 👨‍💻 About Me
 
-### 01. Intelligent Document Verification System
+B.Tech **AI & ML** student with hands-on knowledge of **Python, SQL, Excel, and Data Analysis**. I enjoy data preprocessing, visualization, machine learning, and extracting insights from datasets. I'm interested in applying data-driven approaches to real-world business problems.
 
-**AI-powered document extraction and verification**
-
-Developed a document verification solution that extracts and validates information from semi-structured documents.
-
-**Core Technologies**
-
-`Python` `EasyOCR` `OpenCV` `NLP` `RapidFuzz` `Streamlit`
-
-**Key Contributions**
-
-- Extracted text and information from uploaded documents.
-- Applied OCR and NLP for document information processing.
-- Validated extracted details using fuzzy matching.
-- Automated document verification to reduce manual effort.
-
-<div align="left">
-<a href="https://github.com/Ganesh23013987/extraction_and_verification_of_semi_categorized_data">
-<img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-181717?style=for-the-badge&logo=github"/>
-</a>
-</div>
+- 🎓 Pursuing B.Tech in AI & ML at **Saveetha Engineering College, Chennai** (2023 – 2027)
+- 🔭 Currently exploring machine learning and data analytics
+- 🌐 Previously worked on web design & development
+- 🗣️ Languages: English, Tamil
 
 ---
 
-### 02. IBM Z Datathon 2025 – Cloudburst Prediction System
+## 🛠️ Tech Stack
 
-**Machine learning-based rainfall prediction**
+**Programming & Web**
 
-Developed a machine learning application to predict the possibility of heavy rainfall using meteorological data.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Core Technologies**
+**Data & Machine Learning**
 
-`Python` `XGBoost` `Machine Learning` `Flask` `HTML` `CSS`
+![Excel](https://img.shields.io/badge/MS_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge)
 
-**Key Contributions**
+**Frameworks & Tools**
 
-- Processed meteorological attributes such as temperature, humidity, rainfall and pressure.
-- Applied XGBoost for prediction.
-- Developed a Flask-based web application to display results.
-
-**Event:** IBM Z Datathon 2025
-
----
-
-## 04 / PROFESSIONAL EXPERIENCE
-
-### Web Designing and Development Intern
-
-**Connect Infosystems**
-
-*June 2024 – July 2024*
-
-- Developed 2+ responsive websites with user-friendly interfaces.
-- Improved website usability and responsiveness across 10+ pages.
-- Created CodeLearn with 5+ interactive pages.
-- Worked with HTML, CSS and JavaScript.
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-## 05 / EDUCATION
+## 🚀 Featured Projects
 
-| Qualification | Institution | Year / Result |
-|---|---|---|
-| B.Tech – AI & ML | Saveetha Engineering College | 2023–2027 |
-| Higher Secondary | Nehru Govt Boys Hr Sec School | 2016–2023 |
+### 📄 Intelligent Document Verification System
+Automates verification of semi-structured documents to reduce manual effort and improve accuracy.
 
-**Current CGPA: 8.54 / 10**
+- Extracts and validates information using **OCR, NLP, and Fuzzy Matching**
+- Improves consistency and accuracy of document information extraction
+- **Tech:** `Python` `OCR` `NLP` `Fuzzy Matching`
+
+🔗 [View Repository](https://github.com/Ganesh23013987/REPLACE-WITH-REPO-NAME)
+
+### ⛈️ Cloudburst Prediction System — *IBM Z Datathon 2025*
+A machine learning model that predicts the possibility of heavy rainfall.
+
+- Trained on meteorological data: temperature, humidity, rainfall, and pressure
+- Built a web app to display prediction results
+- **Tech:** `Python` `XGBoost` `Flask` `HTML` `CSS`
+
+🔗 [View Repository](https://github.com/Ganesh23013987/REPLACE-WITH-REPO-NAME)
 
 ---
 
-## 06 / CERTIFICATIONS
+## 💼 Experience
 
-- Fundamentals of AI
-- Introduction to Machine Learning
-- SQL Basics
+**Web Designing & Development Intern — Connect Infosystems** *(Jun 2024 – Jul 2024)*
+
+- Developed 2+ responsive websites with user-friendly, interactive interfaces
+- Improved usability and responsiveness across 10+ web pages
+- Built a **CodeLearn** website with 5+ interactive pages using HTML, CSS, and JavaScript
 
 ---
 
-## 07 / GITHUB ANALYTICS
+## 🏅 Certifications
+
+- ✅ Fundamentals of AI
+- ✅ Introduction to Machine Learning
+- ✅ SQL Basics
+
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-<a href="https://github.com/Ganesh23013987">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ganesh23013987&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-</a>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ganesh23013987&show_icons=true&theme=radical&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganesh23013987&layout=compact&theme=radical&hide_border=true" />
 
-<a href="https://github.com/Ganesh23013987">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganesh23013987&layout=compact&theme=tokyonight&hide_border=true"/>
-</a>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Ganesh23013987&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=Ganesh23013987&theme=radical&hide_border=true" />
 
 </div>
 
 ---
 
-## 08 / LET'S CONNECT
+## 📫 Let's Connect
+
+I'm open to internships, collaborations, and data/ML opportunities.
+
+- 📧 **Email:** [ganeshdganesh020@gmail.com](mailto:ganeshdganesh020@gmail.com)
+- 💼 **LinkedIn:** [ganesh-d-aba60b317](https://linkedin.com/in/ganesh-d-aba60b317)
 
 <div align="center">
 
-### OPEN TO CONNECTING WITH DEVELOPERS, RECRUITERS & COLLABORATORS
-
-<br/>
-
-<a href="https://github.com/Ganesh23013987">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/ganesh-d-aba60b317">
-<img src="https://img.shields.io/badge/LinkedIn-Professional%20Network-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<br/><br/>
-
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=ganeshdganesh020@gmail.com&su=Professional%20Enquiry">
-<img src="https://img.shields.io/badge/Gmail-Send%20an%20Enquiry-DB4437?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-**Email:** [ganeshdganesh020@gmail.com](mailto:ganeshdganesh020@gmail.com)
-
-**Location:** Chennai, Tamil Nadu, India
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101C2C,100:163B59&height=2" width="75%"/>
-
-### Building skills. Creating solutions. Growing every day.
-
-<sub>Thank you for visiting my GitHub portfolio.</sub>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101C2C,100:163B59&height=100&section=footer" width="100%"/>
+⭐ *Thanks for stopping by! Feel free to explore my repositories.* ⭐
 
 </div>
