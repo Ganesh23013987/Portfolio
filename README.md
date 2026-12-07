@@ -53,7 +53,9 @@ I am passionate about developing intelligent applications and solving real-world
   <img src="https://img.shields.io/badge/MACHINE%20LEARNING-142D3E?style=for-the-badge" />
   <img src="https://img.shields.io/badge/DATA%20ANALYTICS-009688?style=for-the-badge" />
 </p>
+
 <br/>
+
 <p align="center">
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
@@ -62,7 +64,9 @@ I am passionate about developing intelligent applications and solving real-world
   <img src="https://img.shields.io/badge/MS%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
   <img src="https://img.shields.io/badge/ML%20Fundamentals-FF8C00?style=for-the-badge" />
 </p>
+
 <br/>
+
 ### 🌐 Web Development & Tools
 
 <img src="https://skillicons.dev/icons?i=html,css,js,streamlit,git,github,vscode" alt="Web development and developer tools"/>
