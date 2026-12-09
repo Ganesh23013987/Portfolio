@@ -74,7 +74,7 @@ I am passionate about developing intelligent applications and solving real-world
 <br/>
 
 
-<h3 align="center">🌐 Web Development & Tools</h3>
+### 🌐 Web Development & Tools
 
 
 <p align="center">
