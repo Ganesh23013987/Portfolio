@@ -65,11 +65,18 @@ I am passionate about developing intelligent applications and solving real-world
 
 <br/>
 
+
 <h3 align="center">🌐 Web Development & Tools</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,streamlit,git,github,vscode&theme=dark" alt="HTML CSS Streamlit Git GitHub VS Code"/>
+  <img src="https://skillicons.dev/icons?i=html" height="50" alt="HTML"/>
+  <img src="https://skillicons.dev/icons?i=css" height="50" alt="CSS"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" height="50" alt="Streamlit"/>
+  <img src="https://skillicons.dev/icons?i=git" height="50" alt="Git"/>
+  <img src="https://skillicons.dev/icons?i=github" height="50" alt="GitHub"/>
+  <img src="https://skillicons.dev/icons?i=vscode" height="50" alt="VS Code"/>
 </p>
+
 </div>
 
 ---
