@@ -43,8 +43,6 @@ I am passionate about developing intelligent applications and solving real-world
 ### 💻 Programming Languages
 
 
-<h3 align="center">💻 Programming Languages</h3>
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python" height="50" alt="Python"/>
   &nbsp;&nbsp;&nbsp;&nbsp;
@@ -78,8 +76,6 @@ I am passionate about developing intelligent applications and solving real-world
 
 <h3 align="center">🌐 Web Development & Tools</h3>
 
-
-<h3 align="center">🌐 Web Development & Tools</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html" height="50" alt="HTML"/>
